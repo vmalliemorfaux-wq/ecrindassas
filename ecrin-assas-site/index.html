@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>L'Écrin d'Assas — Équitation de légèreté · Centre équestre près de Montpellier</title>
+
+  <meta name="description" content="L'Écrin d'Assas, centre équestre fondé par Serge Bodren à Assas (34820), près de Montpellier. Équitation de légèreté, école, stages, pension, compétition. Petits groupes de 6 élèves maximum. Label Sport-Étude et CFA équin." />
+  <meta name="theme-color" content="#2C3E2D" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:title" content="L'Écrin d'Assas — Équitation de légèreté" />
+  <meta property="og:description" content="Centre équestre d'exception près de Montpellier. Petits groupes, équitation juste, héritage du cheval respecté depuis 2010." />
+  <meta property="og:url" content="https://ecrin-assas.fr" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?w=1200&q=80" />
+
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"EquestrianCenter","name":"L'Écrin d'Assas","founder":"Serge Bodren","foundingDate":"2010","telephone":"+33616384250","email":"contact@ecrin-assas.fr","url":"https://ecrin-assas.fr","address":{"@type":"PostalAddress","streetAddress":"Chemin Départemental 145","addressLocality":"Assas","postalCode":"34820","addressRegion":"Hérault","addressCountry":"FR"},"geo":{"@type":"GeoCoordinates","latitude":43.7117,"longitude":3.9133},"openingHours":"Mo-Sa 09:00-19:30","priceRange":"€€","image":"https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?w=1200&q=80","sameAs":["https://facebook.com/ecrindassas"]}
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=DM+Sans:wght@300;400;500&family=Italiana&display=swap" rel="stylesheet" />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%232C3E2D'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='18' fill='%23C9A96E' text-anchor='middle' font-style='italic'%3EÉ%3C/text%3E%3C/svg%3E" />
+
+  <style>
+:root{--green:#2C3E2D;--green-deep:#1F2E20;--green-soft:#3A4F3B;--sand:#D4B896;--sand-light:#E5D2B3;--ivory:#F5F0E8;--ivory-warm:#EFE7D8;--gold:#C9A96E;--gold-light:#DCC394;--gold-dim:rgba(201,169,110,0.35);--ink:#1a1f1a;--ink-soft:#4a544a;--serif:'Cormorant Garamond','Playfair Display',Georgia,serif;--sans:'DM Sans',system-ui,sans-serif;--display:'Italiana','Cormorant Garamond',serif;--max:1320px;--pad:clamp(1.25rem,4vw,4rem);--ease:cubic-bezier(0.22,1,0.36,1);--ease-out:cubic-bezier(0.16,1,0.3,1)}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);font-weight:300;background:var(--ivory);color:var(--ink);line-height:1.6;overflow-x:hidden}
+@media(hover:hover){html.js-ready body{cursor:none}}
+img,svg,iframe{max-width:100%;display:block}
+img{height:auto}
+a{color:inherit;text-decoration:none}
+button{font:inherit;border:0;background:0;cursor:pointer;color:inherit}
+::selection{background:var(--gold);color:var(--green-deep)}
+@media(hover:none){body{cursor:auto}.cursor{display:none!important}}
+.grain{position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:0.35;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.2' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.3 0 0 0 0 0.25 0 0 0 0 0.15 0 0 0 0.15 0'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E");background-size:200px 200px}
+.cursor{position:fixed;top:0;left:0;pointer-events:none;z-index:9999;mix-blend-mode:difference}
+.cursor__ring{position:fixed;top:0;left:0;width:36px;height:36px;margin:-18px 0 0 -18px;border:1px solid var(--gold);border-radius:50%;transition:transform 0.25s var(--ease),width 0.25s var(--ease),height 0.25s var(--ease),border-color 0.25s;will-change:transform}
+.cursor__dot{position:fixed;top:0;left:0;width:4px;height:4px;margin:-2px 0 0 -2px;background:var(--gold);border-radius:50%;will-change:transform}
+.cursor.is-hover .cursor__ring{width:60px;height:60px;margin:-30px 0 0 -30px;border-color:var(--gold-light);background:rgba(201,169,110,0.08)}
+.progress{position:fixed;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,var(--gold) 0%,var(--gold-light) 100%);z-index:10000;transition:width 0.05s linear}
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:1.5rem 0;transition:background 0.4s var(--ease),padding 0.4s var(--ease),backdrop-filter 0.4s}
+.nav__inner{max-width:var(--max);margin:0 auto;padding:0 var(--pad);display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:2rem}
+.nav__brand{display:flex;align-items:center;gap:0.85rem;color:var(--ivory)}
+.nav.is-stuck .nav__brand{color:var(--green-deep)}
+.monogram{width:44px;height:44px;flex-shrink:0}
+.monogram--large{width:64px;height:64px}
+.nav__wordmark{display:flex;flex-direction:column;line-height:1}
+.nav__name{font-family:var(--serif);font-size:1.35rem;letter-spacing:0.02em;font-weight:500}
+.nav__sub{font-family:var(--sans);font-size:0.65rem;letter-spacing:0.28em;text-transform:uppercase;margin-top:0.4rem;opacity:0.75}
+.nav__links{display:flex;justify-content:center;gap:2.4rem}
+.nav__links a{font-size:0.78rem;letter-spacing:0.16em;text-transform:uppercase;color:var(--ivory);position:relative;padding-bottom:4px;transition:color 0.3s}
+.nav.is-stuck .nav__links a{color:var(--green-deep)}
+.nav__links a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform 0.4s var(--ease)}
+.nav__links a:hover{color:var(--gold)}
+.nav__links a:hover::after{transform:scaleX(1)}
+.nav__cta{font-family:var(--serif);font-style:italic;font-size:1.05rem;color:var(--ivory);position:relative;padding:0.5rem 0}
+.nav.is-stuck .nav__cta{color:var(--green-deep)}
+.nav__cta-line{position:relative}
+.nav__cta-line::before{content:"—";margin-right:0.6rem;color:var(--gold)}
+.nav.is-stuck{background:rgba(245,240,232,0.85);backdrop-filter:blur(20px) saturate(140%);-webkit-backdrop-filter:blur(20px) saturate(140%);padding:0.85rem 0;box-shadow:0 1px 0 var(--gold-dim)}
+.nav__burger{display:none;width:36px;height:36px;flex-direction:column;justify-content:center;gap:5px}
+.nav__burger span{display:block;height:1px;background:var(--ivory);transition:transform 0.3s,opacity 0.3s,background 0.3s}
+.nav__burger span:nth-child(1){width:24px}
+.nav__burger span:nth-child(2){width:18px;margin-left:auto}
+.nav__burger span:nth-child(3){width:24px}
+.nav.is-stuck .nav__burger span{background:var(--green-deep)}
+.nav__burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);width:24px}
+.nav__burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav__burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);width:24px}
+.drawer{position:fixed;top:0;left:0;right:0;bottom:0;background:var(--green-deep);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:1.4rem;padding:4rem 2rem;transform:translateX(100%);transition:transform 0.5s var(--ease);z-index:90}
+.drawer.is-open{transform:translateX(0)}
+.drawer a{font-family:var(--serif);font-size:1.6rem;font-style:italic;color:var(--ivory)}
+.drawer a:hover{color:var(--gold)}
+.drawer__phone{margin-top:1.5rem;font-style:normal!important;font-family:var(--sans)!important;font-size:0.85rem!important;letter-spacing:0.3em;color:var(--gold)!important;padding:1rem 2rem;border:1px solid var(--gold)}
+.hero{position:relative;height:100vh;min-height:720px;overflow:hidden;background:var(--green-deep);color:var(--ivory);display:flex;align-items:center;justify-content:center}
+.hero__media{position:absolute;inset:0;z-index:1}
+.hero__img{width:100%;height:110%;object-fit:cover;object-position:center 35%;will-change:transform;animation:kenburns 24s ease-in-out infinite alternate;filter:brightness(0.7) contrast(1.05) saturate(0.95)}
+@keyframes kenburns{0%{transform:scale(1) translateY(0)}100%{transform:scale(1.08) translateY(-2%)}}
+.hero__veil{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 80%,transparent 0%,rgba(31,46,32,0.65) 80%),linear-gradient(180deg,rgba(31,46,32,0.55) 0%,rgba(31,46,32,0.1) 30%,rgba(31,46,32,0.35) 70%,rgba(31,46,32,0.85) 100%)}
+.hero__content{position:relative;z-index:2;text-align:center;padding:0 var(--pad);max-width:1100px}
+.hero__eyebrow{font-size:0.7rem;letter-spacing:0.42em;text-transform:uppercase;color:var(--gold);margin:0 0 2.5rem 0;display:inline-flex;align-items:center;gap:1.2rem}
+.hairline{display:inline-block;width:40px;height:1px;background:var(--gold)}
+.hero__title{font-family:var(--serif);font-weight:400;font-size:clamp(3.5rem,11vw,9.5rem);line-height:0.95;margin:0;letter-spacing:-0.01em;color:var(--ivory)}
+.hero__title em{font-style:italic;font-weight:300;color:var(--gold);display:inline-block}
+.hero__lead{font-family:var(--serif);font-weight:300;font-style:italic;font-size:clamp(1.1rem,1.6vw,1.4rem);line-height:1.5;color:var(--sand-light);margin:2rem 0 2.8rem 0}
+.hero__ctas{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+.hero__scroll{position:absolute;bottom:2.5rem;left:50%;transform:translateX(-50%);z-index:3;display:flex;flex-direction:column;align-items:center;gap:0.8rem}
+.hero__scroll-line{width:1px;height:50px;background:linear-gradient(to bottom,transparent,var(--gold));animation:scrollLine 2.2s ease-in-out infinite}
+@keyframes scrollLine{0%,100%{transform:scaleY(0.4);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}}
+.hero__scroll-text{font-size:0.65rem;letter-spacing:0.4em;text-transform:uppercase;color:var(--gold)}
+.hero__plate{position:absolute;bottom:2rem;right:2rem;z-index:3;color:var(--gold);width:220px}
+.btn{display:inline-flex;align-items:center;gap:0.85rem;padding:1.05rem 2rem;font-family:var(--sans);font-weight:400;font-size:0.78rem;letter-spacing:0.22em;text-transform:uppercase;border:1px solid transparent;transition:all 0.4s var(--ease);position:relative;overflow:hidden}
+.btn svg{width:16px;height:16px;transition:transform 0.4s var(--ease)}
+.btn:hover svg{transform:translateX(4px)}
+.btn--filled{background:var(--gold);color:var(--green-deep);border-color:var(--gold)}
+.btn--filled:hover{background:var(--gold-light);border-color:var(--gold-light);transform:translateY(-2px);box-shadow:0 12px 24px -12px rgba(201,169,110,0.6)}
+.btn--ghost{background:transparent;color:var(--ivory);border-color:rgba(245,240,232,0.45)}
+.btn--ghost:hover{border-color:var(--gold);color:var(--gold);background:rgba(201,169,110,0.06)}
+.btn--block{width:100%;justify-content:center}
+.section{position:relative;padding:clamp(5rem,10vw,10rem) var(--pad);max-width:var(--max);margin:0 auto}
+.numeral{position:absolute;top:clamp(2rem,6vw,5rem);right:clamp(1.5rem,4vw,4rem);font-family:var(--display);font-size:clamp(8rem,20vw,18rem);line-height:0.8;color:var(--gold);opacity:0.08;pointer-events:none;z-index:0;user-select:none}
+.section__head{margin-bottom:clamp(3rem,6vw,5.5rem);position:relative;z-index:1;max-width:820px}
+.eyebrow{font-size:0.7rem;letter-spacing:0.42em;text-transform:uppercase;color:var(--green-soft);margin:0 0 1.8rem 0;display:inline-flex;align-items:center;gap:1.2rem}
+.eyebrow .hairline{background:var(--gold)}
+.section__title{font-family:var(--serif);font-weight:400;font-size:clamp(2.4rem,5.5vw,4.6rem);line-height:1.05;letter-spacing:-0.01em;margin:0;color:var(--green-deep)}
+.section__title em{font-style:italic;color:var(--gold);font-weight:300}
+.section__lead{font-family:var(--serif);font-style:italic;font-weight:300;font-size:1.25rem;line-height:1.5;max-width:580px;color:var(--ink-soft);margin:1.6rem 0 0 0}
+.ecole{background:var(--ivory)}
+.ecole__grid{display:grid;grid-template-columns:0.85fr 1fr;gap:clamp(2.5rem,6vw,6rem);align-items:flex-start}
+.ecole__portrait{position:relative;aspect-ratio:3/4;overflow:hidden}
+.ecole__portrait img{width:100%;height:100%;object-fit:cover;filter:saturate(0.92);transition:transform 1.2s var(--ease)}
+.ecole__portrait:hover img{transform:scale(1.04)}
+.ecole__caption{position:absolute;bottom:1.5rem;left:1.5rem;right:1.5rem;display:flex;justify-content:space-between;align-items:flex-end;padding-top:1rem;border-top:1px solid rgba(245,240,232,0.5);color:var(--ivory)}
+.ecole__caption-name{font-family:var(--serif);font-style:italic;font-size:1.4rem}
+.ecole__caption-role{font-size:0.65rem;letter-spacing:0.28em;text-transform:uppercase;opacity:0.85}
+.ecole__body p{font-size:1.05rem;line-height:1.75;color:var(--ink-soft);margin:0 0 1.4rem 0}
+.ecole__body em{font-family:var(--serif);font-style:italic;color:var(--green-deep);font-size:1.1em}
+.ecole__lead{font-family:var(--serif)!important;font-style:italic;font-size:1.5rem!important;line-height:1.4!important;color:var(--green-deep)!important;margin-bottom:2rem!important}
+.ecole__stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:3rem;padding-top:2.5rem;border-top:1px solid var(--gold-dim)}
+.stat{display:flex;flex-direction:column;gap:0.6rem}
+.stat__figure{font-family:var(--display);font-size:clamp(2.5rem,4vw,3.6rem);line-height:1;color:var(--gold)}
+.stat__label{font-size:0.7rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--green-soft);line-height:1.5}
+.activites{background:var(--ivory-warm)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;position:relative;z-index:1}
+.card{background:var(--ivory);padding:2.5rem 2rem;border:1px solid var(--gold-dim);position:relative;transition:all 0.5s var(--ease);overflow:hidden;display:flex;flex-direction:column;min-height:320px}
+.card::before{content:"";position:absolute;top:0;left:0;width:100%;height:2px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform 0.6s var(--ease)}
+.card:hover{background:var(--green-deep);border-color:var(--green-deep);transform:translateY(-6px);box-shadow:0 30px 60px -30px rgba(44,62,45,0.5)}
+.card:hover::before{transform:scaleX(1)}
+.card:hover .card__num{color:var(--gold)}
+.card:hover .card__title,.card:hover .card__body,.card:hover .card__meta{color:var(--ivory)}
+.card:hover .card__link{color:var(--gold);border-color:var(--gold)}
+.card:hover .card__meta{border-color:rgba(201,169,110,0.3)}
+.card--featured{grid-row:span 1;background:var(--green-deep);color:var(--ivory)}
+.card--featured .card__num{color:var(--gold)}
+.card--featured .card__title,.card--featured .card__body,.card--featured .card__meta{color:var(--ivory)}
+.card--featured .card__meta{border-color:rgba(201,169,110,0.3)}
+.card--featured .card__link{color:var(--gold);border-color:var(--gold)}
+.card__num{font-family:var(--display);font-size:1.1rem;color:var(--gold);margin-bottom:2rem;letter-spacing:0.1em;transition:color 0.5s}
+.card__title{font-family:var(--serif);font-size:1.6rem;font-weight:500;line-height:1.2;margin:0 0 0.4rem 0;color:var(--green-deep);transition:color 0.5s}
+.card__meta{font-size:0.7rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--gold);padding-bottom:1rem;margin-bottom:1rem;border-bottom:1px solid var(--gold-dim);transition:all 0.5s}
+.card__body{font-size:0.92rem;line-height:1.65;color:var(--ink-soft);flex-grow:1;transition:color 0.5s}
+.card__link{display:inline-flex;align-items:center;gap:0.6rem;margin-top:1.5rem;font-size:0.7rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--green-deep);padding-bottom:0.4rem;border-bottom:1px solid transparent;align-self:flex-start;transition:all 0.4s var(--ease)}
+.card__link svg{width:14px;height:14px}
+.planning{background:var(--ivory)}
+.planning__wrap{position:relative;z-index:1;margin-bottom:5rem}
+.planning__grid{display:grid;grid-template-columns:1.3fr repeat(6,1fr);background:var(--green-deep);color:var(--ivory);border:1px solid var(--green-deep);position:relative;overflow:hidden}
+.planning__grid > *{padding:1.15rem 0.85rem;border-right:1px solid rgba(201,169,110,0.15);border-bottom:1px solid rgba(201,169,110,0.15);font-size:0.78rem;display:flex;flex-direction:column;justify-content:center;gap:0.2rem;min-height:70px}
+.planning__grid > *:nth-child(7n){border-right:0}
+.planning__head{background:var(--green-deep);color:var(--gold);font-family:var(--display);font-size:0.9rem!important;letter-spacing:0.18em;text-transform:uppercase;text-align:center;align-items:center;border-bottom:1px solid var(--gold);padding:1.25rem 0.85rem!important}
+.planning__time{background:var(--green-soft);color:var(--sand-light);font-family:var(--serif);font-style:italic;font-size:0.92rem!important;letter-spacing:0.04em}
+.planning__slot{background:rgba(245,240,232,0.04);text-align:center;align-items:center}
+.planning__slot:hover{background:rgba(201,169,110,0.1)}
+.slot-name{font-family:var(--serif);font-size:0.95rem;color:var(--ivory)}
+.slot-tag{font-size:0.6rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold);opacity:0.8}
+.planning__slot--empty{color:rgba(245,240,232,0.25);font-family:var(--serif);font-size:1.2rem}
+.planning__slot--special{background:rgba(201,169,110,0.15)}
+.planning__slot--special .slot-name{color:var(--gold)}
+.planning__note{font-family:var(--serif);font-style:italic;color:var(--ink-soft);margin-top:2rem;font-size:0.95rem}
+.planning__note em{color:var(--gold);font-style:normal;font-family:var(--sans);font-size:0.7rem;letter-spacing:0.22em;text-transform:uppercase;margin-right:0.6rem}
+.planning__cta{display:grid;grid-template-columns:1fr auto;align-items:center;gap:2.5rem;padding:2.5rem clamp(1.5rem,4vw,3rem);margin-top:3rem;background:linear-gradient(135deg,var(--green-deep) 0%,var(--green) 100%);color:var(--ivory);position:relative;overflow:hidden}
+.planning__cta::before{content:"";position:absolute;top:-80px;right:-80px;width:300px;height:300px;background:radial-gradient(circle,var(--gold) 0%,transparent 70%);opacity:0.08;pointer-events:none}
+.planning__cta-text{max-width:560px}
+.planning__cta-text .eyebrow{color:var(--gold);margin-bottom:0.85rem}
+.planning__cta-text p:not(.eyebrow){font-family:var(--serif);font-style:italic;font-size:1.3rem;line-height:1.45;margin:0;color:var(--sand-light)}
+.tarifs{background:var(--ivory-warm)}
+.tarifs__sub-eyebrow{font-size:0.65rem;letter-spacing:0.32em;text-transform:uppercase;color:var(--gold);margin:0 0 1.2rem 0;display:inline-block}
+.tarifs__inscription{padding:2.5rem 0;margin:-1rem 0 4rem 0;border-top:1px solid var(--gold-dim);border-bottom:1px solid var(--gold-dim);position:relative;z-index:1}
+.inscription-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem}
+.inscription-list li{display:flex;flex-direction:column;gap:0.4rem;position:relative;padding-left:1.5rem}
+.inscription-list li::before{content:"";position:absolute;left:0;top:0.3rem;width:6px;height:6px;background:var(--gold);border-radius:50%}
+.ins-label{font-size:0.7rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--green-soft)}
+.ins-value{font-family:var(--display);font-size:2.2rem;color:var(--green-deep);line-height:1;margin:0.25rem 0}
+.ins-hint{font-family:var(--serif);font-style:italic;color:var(--ink-soft);font-size:0.92rem}
+.tarifs__block{padding:3rem 0;position:relative;z-index:1}
+.tarifs__block-head{margin-bottom:2.5rem;display:flex;flex-direction:column;gap:0.6rem;max-width:720px}
+.tarifs__block-head h3{font-family:var(--serif);font-size:clamp(1.7rem,3vw,2.6rem);font-weight:400;margin:0;line-height:1.15;color:var(--green-deep);letter-spacing:-0.005em}
+.tarifs__block-head p:not(.tarifs__sub-eyebrow){font-family:var(--serif);font-style:italic;color:var(--ink-soft);font-size:1.05rem;line-height:1.5;margin:0.4rem 0 0 0}
+.tarifs__cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.tarif-card{background:var(--ivory);padding:2.3rem 2rem;border:1px solid var(--gold-dim);position:relative;transition:all 0.5s var(--ease);display:flex;flex-direction:column;gap:0.5rem;overflow:hidden}
+.tarif-card::before{content:"";position:absolute;top:0;left:0;width:100%;height:2px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform 0.6s var(--ease)}
+.tarif-card:hover{border-color:var(--gold);transform:translateY(-4px);box-shadow:0 24px 48px -24px rgba(44,62,45,0.3)}
+.tarif-card:hover::before{transform:scaleX(1)}
+.tarif-card__niveau{font-family:var(--serif);font-style:italic;font-size:1.4rem;color:var(--green-deep);margin:0 0 1rem 0;padding-bottom:1rem;border-bottom:1px solid var(--gold-dim)}
+.tarif-card__price{display:flex;align-items:baseline;gap:0.5rem;margin:0.4rem 0 0 0;line-height:1}
+.tarif-card__price .amount{font-family:var(--display);font-size:4rem;color:var(--gold);line-height:0.9}
+.tarif-card__price .unit{font-size:0.75rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--green-soft)}
+.tarif-card__year{font-family:var(--serif);font-style:italic;font-size:1rem;color:var(--ink-soft);margin:0.6rem 0 0 0}
+.tarif-card__detail{font-size:0.7rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--green-soft);margin:0.8rem 0 0 0;padding-top:0.8rem;border-top:1px solid var(--gold-dim)}
+.tarifs__perk{margin-top:1.8rem;padding:1.1rem 1.4rem;background:rgba(201,169,110,0.1);border-left:2px solid var(--gold);font-family:var(--serif);font-style:italic;font-size:0.98rem;color:var(--ink-soft);line-height:1.55}
+.tarifs__perk em{font-style:normal;font-family:var(--sans);font-size:0.65rem;letter-spacing:0.32em;text-transform:uppercase;color:var(--gold);margin-right:0.6rem}
+.tarifs__block--dark{background:linear-gradient(135deg,var(--green-deep) 0%,var(--green) 100%);color:var(--ivory);padding:clamp(2.5rem,5vw,4.5rem);margin:2.5rem 0;overflow:hidden}
+.tarifs__block--dark::before{content:"";position:absolute;top:-100px;right:-100px;width:400px;height:400px;background:radial-gradient(circle,var(--gold) 0%,transparent 70%);opacity:0.1;pointer-events:none}
+.tarifs__block--dark .tarifs__block-head h3{color:var(--ivory)}
+.tarifs__block--dark .tarifs__sub-eyebrow{color:var(--gold)}
+.tarifs__block--dark .tarifs__block-head p:not(.tarifs__sub-eyebrow){color:var(--sand-light)}
+.tarifs__block--dark .tarifs__perk{background:rgba(201,169,110,0.15);color:var(--sand-light)}
+.tarifs__compet-grid{display:grid;grid-template-columns:1fr 1.5fr;gap:2rem;position:relative;z-index:1;margin-bottom:2rem}
+.compet-col{padding:2rem 1.8rem;background:rgba(245,240,232,0.04);border:1px solid rgba(201,169,110,0.2)}
+.compet-col--featured{background:rgba(201,169,110,0.08);border-color:var(--gold)}
+.compet-col__title{font-family:var(--serif);font-size:1.35rem;color:var(--ivory);margin:0 0 0.4rem 0}
+.compet-col__sub{font-family:var(--serif);font-style:italic;color:var(--sand-light);font-size:0.92rem;margin:0 0 1.6rem 0;line-height:1.5;opacity:0.85}
+.compet-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column}
+.compet-list li{display:grid;grid-template-columns:auto 1fr auto;align-items:baseline;column-gap:1rem;row-gap:0.4rem;padding:1.1rem 0;border-bottom:1px solid rgba(201,169,110,0.15)}
+.compet-list li:last-child{border-bottom:0}
+.compet-list .indice{font-size:0.7rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--gold);grid-column:1}
+.compet-list .amount{font-family:var(--display);font-size:1.6rem;color:var(--ivory);grid-column:2;text-align:right}
+.compet-list .unit{font-size:0.7rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--sand-light);opacity:0.75;grid-column:3}
+.compet-list .horses{grid-column:1 / -1;font-family:var(--serif);font-style:italic;color:var(--sand-light);font-size:0.88rem;opacity:0.7;margin-top:0.1rem}
+.tarifs__split{display:grid;grid-template-columns:1.3fr 1fr;gap:3rem;margin-top:1.5rem}
+.tarifs__split .tarifs__block{padding:1.5rem 0}
+.tarifs__line-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column}
+.tarifs__line-list li{display:flex;justify-content:space-between;align-items:baseline;gap:1.5rem;padding:1.05rem 0;border-bottom:1px solid var(--gold-dim)}
+.tarifs__line-list li.line-divider{height:0;padding:0;margin:0.5rem 0;border-bottom:1px solid var(--gold);opacity:0.5}
+.tarifs__line-list li:last-child{border-bottom:0}
+.tarifs__line-list li > span{font-family:var(--serif);font-size:1.05rem;color:var(--green-deep);line-height:1.4}
+.tarifs__line-list li > span em{font-style:italic;color:var(--ink-soft);font-size:0.9em}
+.tarifs__line-list b{font-family:var(--display);font-size:1.35rem;color:var(--gold);font-weight:400;white-space:nowrap}
+.tarifs__perk-mini{margin:1.2rem 0 0 0;font-family:var(--serif);font-style:italic;font-size:0.92rem;color:var(--ink-soft);text-align:right}
+.tarifs__perk-mini em{color:var(--gold);font-style:normal;margin-right:0.5rem}
+.tarifs__footnote{margin-top:3.5rem;padding-top:2rem;border-top:1px solid var(--gold-dim);font-family:var(--serif);font-style:italic;color:var(--ink-soft);font-size:0.95rem;line-height:1.65;max-width:880px}
+.tarifs__footnote em{font-style:normal;font-family:var(--sans);font-size:0.65rem;letter-spacing:0.32em;text-transform:uppercase;color:var(--gold);margin-right:0.6rem}
+.palmares{background:var(--green-deep);color:var(--ivory)}
+.palmares .section__title{color:var(--ivory)}
+.palmares .eyebrow{color:var(--gold)}
+.palmares .numeral{color:var(--gold);opacity:0.06}
+.badge-row{display:grid;grid-template-columns:130px 1fr;gap:2.5rem;align-items:center;padding:2.5rem 0;margin-bottom:4rem;border-top:1px solid var(--gold-dim);border-bottom:1px solid var(--gold-dim);position:relative;z-index:1}
+.badge{width:130px;height:130px;color:var(--gold);animation:rotate 60s linear infinite}
+@keyframes rotate{to{transform:rotate(360deg)}}
+.badge-row p{font-family:var(--serif);font-style:italic;font-size:1.3rem;line-height:1.5;color:var(--sand-light);margin:0;max-width:580px}
+.timeline{list-style:none;padding:0;margin:0;position:relative;z-index:1;max-width:900px}
+.timeline::before{content:"";position:absolute;left:100px;top:0;bottom:0;width:1px;background:linear-gradient(to bottom,transparent,var(--gold) 5%,var(--gold) 95%,transparent)}
+.timeline__item{display:grid;grid-template-columns:100px 1fr;gap:3rem;padding:2rem 0;position:relative}
+.timeline__item::before{content:"";position:absolute;left:96px;top:2.6rem;width:9px;height:9px;background:var(--gold);border-radius:50%;box-shadow:0 0 0 4px var(--green-deep)}
+.timeline__year{font-family:var(--display);font-size:2rem;color:var(--gold);line-height:1;padding-top:0.3rem;text-align:right}
+.timeline__body h4{font-family:var(--serif);font-size:1.55rem;font-weight:400;margin:0 0 0.6rem 0;line-height:1.2}
+.timeline__body p{font-size:0.95rem;color:var(--sand-light);margin:0;line-height:1.65;max-width:540px}
+.temoignages{background:var(--sand-light)}
+.temoignages .section__title{color:var(--green-deep)}
+.temoignages .numeral{color:var(--green);opacity:0.1}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;position:relative;z-index:1}
+.quote{background:var(--ivory);padding:3rem 2.5rem 2.5rem 2.5rem;margin:0;position:relative;border:1px solid rgba(44,62,45,0.1);display:flex;flex-direction:column}
+.quote::after{content:"";position:absolute;inset:0;border:1px solid var(--gold);opacity:0;transition:opacity 0.5s;pointer-events:none;transform:translate(8px,8px)}
+.quote:hover::after{opacity:0.5}
+.quote__mark{position:absolute;top:1rem;left:1.5rem;width:40px;height:40px;color:var(--gold);opacity:0.4}
+.quote p{font-family:var(--serif);font-size:1.15rem;font-style:italic;line-height:1.55;color:var(--green-deep);flex-grow:1;margin:0 0 2rem 0}
+.quote footer{border-top:1px solid var(--gold-dim);padding-top:1.2rem;display:flex;flex-direction:column;gap:0.25rem}
+.quote__name{font-family:var(--serif);font-size:1.05rem;color:var(--green-deep);font-weight:500}
+.quote__role{font-size:0.65rem;letter-spacing:0.28em;text-transform:uppercase;color:var(--gold)}
+.contact{background:var(--ivory)}
+.contact__grid{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(2.5rem,6vw,5rem);align-items:flex-start;position:relative;z-index:1}
+.contact__info{display:flex;flex-direction:column;gap:2.2rem}
+.contact__block{display:flex;flex-direction:column;gap:0.4rem}
+.contact__label{font-size:0.65rem;letter-spacing:0.32em;text-transform:uppercase;color:var(--gold);margin:0}
+.contact__value{font-family:var(--serif);font-size:1.4rem;line-height:1.45;margin:0;color:var(--green-deep);font-weight:400}
+.contact__value em{font-style:italic;color:var(--ink-soft);font-size:0.95rem}
+.contact__link{position:relative;display:inline-block;width:fit-content;padding-bottom:4px;border-bottom:1px solid transparent;transition:border-color 0.4s,color 0.4s}
+.contact__link:hover{color:var(--gold);border-color:var(--gold)}
+.contact__social{display:flex;gap:2rem;padding-top:1rem;border-top:1px solid var(--gold-dim)}
+.contact__social a{display:inline-flex;align-items:center;gap:0.55rem;font-size:0.78rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--green-deep);transition:color 0.3s}
+.contact__social a em{font-size:0.65rem;font-family:var(--serif);font-style:italic;letter-spacing:0.02em;text-transform:none;color:var(--gold)}
+.contact__social a:hover{color:var(--gold)}
+.contact__call{margin-top:0.8rem}
+.contact__map{position:relative;aspect-ratio:4/5;background:var(--green-deep);overflow:hidden;border:1px solid var(--gold-dim)}
+.contact__map iframe{width:100%;height:100%;border:0;filter:grayscale(0.6) sepia(0.2) contrast(0.95);transition:filter 0.6s}
+.contact__map:hover iframe{filter:grayscale(0) sepia(0) contrast(1)}
+.contact__pin{position:absolute;bottom:1.5rem;left:1.5rem;background:var(--ivory);padding:0.85rem 1.2rem;display:flex;align-items:center;gap:0.85rem;color:var(--green-deep);font-family:var(--serif);font-style:italic;font-size:1rem;box-shadow:0 8px 24px rgba(0,0,0,0.18)}
+.contact__pin svg{width:22px;color:var(--gold)}
+.footer{background:var(--green-deep);color:var(--sand-light);padding:clamp(4rem,8vw,6rem) 0 0 0}
+.footer__inner{max-width:var(--max);margin:0 auto;padding:0 var(--pad);display:grid;grid-template-columns:1fr 2fr;gap:4rem;padding-bottom:4rem;border-bottom:1px solid rgba(201,169,110,0.15)}
+.footer__brand .monogram{color:var(--gold)}
+.footer__name{font-family:var(--serif);font-size:2rem;color:var(--ivory);margin:1rem 0 0.4rem 0}
+.footer__tag{font-size:0.7rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--gold);margin:0}
+.footer__tag em{font-family:var(--serif);font-style:italic;letter-spacing:0.02em;text-transform:none;font-size:1rem;color:var(--sand-light);display:block;margin-top:0.5rem}
+.footer__cols{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+.footer__col{display:flex;flex-direction:column;gap:0.6rem}
+.footer__col-title{font-size:0.65rem;letter-spacing:0.32em;text-transform:uppercase;color:var(--gold);margin:0 0 0.6rem 0}
+.footer__col a{font-family:var(--serif);font-size:1.05rem;font-weight:300;color:var(--ivory);transition:color 0.3s;line-height:1.4}
+.footer__col a:hover{color:var(--gold)}
+.footer__bar{max-width:var(--max);margin:0 auto;padding:1.5rem var(--pad);display:flex;justify-content:space-between;align-items:center;font-size:0.78rem;color:rgba(212,184,150,0.6)}
+.footer__bar em{font-family:var(--serif);font-style:italic;color:var(--gold);font-size:0.9rem}
+.demo-watermark{position:fixed;inset:0;z-index:9997;pointer-events:none;opacity:0.08;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='560' height='300' viewBox='0 0 560 300'><text x='280' y='150' font-family='Georgia,serif' font-size='17' fill='%231F2E20' text-anchor='middle' letter-spacing='3' transform='rotate(-22 280 150)'>DÉMO · VALENTIN MALLIÉ-MORFAUX · 07 67 63 53 30</text></svg>");background-size:560px 300px;background-repeat:repeat}
+.demo-badge{position:fixed;bottom:1.1rem;left:1.1rem;z-index:10001;display:inline-flex;align-items:stretch;background:rgba(31,46,32,0.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--gold);color:var(--ivory);font-family:var(--sans);font-size:0.66rem;letter-spacing:0.18em;text-transform:uppercase;box-shadow:0 12px 32px rgba(0,0,0,0.35);max-width:calc(100vw - 2rem);overflow:hidden}
+.demo-badge__tag{background:var(--gold);color:var(--green-deep);padding:0.55rem 0.7rem;letter-spacing:0.26em;font-weight:500;display:flex;align-items:center}
+.demo-badge__text{color:var(--sand-light);font-weight:300;padding:0.55rem 0.85rem 0.55rem 0.7rem;display:flex;align-items:center;white-space:nowrap}
+@media(max-width:720px){.demo-watermark{opacity:0.06;background-size:420px 220px}.demo-badge{font-size:0.58rem;bottom:0.7rem;left:0.7rem}.demo-badge__tag{padding:0.45rem 0.55rem;letter-spacing:0.2em}.demo-badge__text{padding:0.45rem 0.65rem}}
+@media(max-width:480px){.demo-badge__text{display:none}}
+@media print{.demo-watermark{opacity:0.4!important}.demo-badge{background:var(--green-deep)!important}}
+[data-reveal]{opacity:1;transform:none;transition:opacity 0.7s var(--ease),transform 0.7s var(--ease)}
+html.js-ready [data-reveal]{opacity:0;transform:translateY(14px)}
+html.js-ready [data-reveal].is-visible{opacity:1;transform:translateY(0)}
+@media(max-width:1024px){
+.nav__links{display:none}
+.nav__cta{display:none}
+.nav__burger{display:flex;margin-left:auto}
+.nav__inner{grid-template-columns:auto auto}
+.ecole__grid{grid-template-columns:1fr;gap:3rem}
+.ecole__portrait{aspect-ratio:4/5;max-width:460px}
+.cards{grid-template-columns:repeat(2,1fr)}
+.card--featured{grid-column:span 2}
+.planning__grid{grid-template-columns:1.2fr repeat(6,1fr)}
+.planning__grid > *{font-size:0.7rem;padding:0.85rem 0.5rem;min-height:60px}
+.slot-name{font-size:0.82rem}
+.planning__head{font-size:0.75rem!important}
+.planning__time{font-size:0.78rem!important}
+.quotes{grid-template-columns:1fr;max-width:640px;margin:0 auto}
+.contact__grid{grid-template-columns:1fr}
+.contact__map{aspect-ratio:16/10}
+.footer__inner{grid-template-columns:1fr;gap:3rem}
+.inscription-list{grid-template-columns:1fr 1fr;gap:2rem}
+.tarifs__cards{grid-template-columns:1fr;max-width:480px}
+.tarifs__compet-grid{grid-template-columns:1fr}
+.tarifs__split{grid-template-columns:1fr;gap:2rem}
+}
+@media(max-width:720px){
+.hero{min-height:600px}
+.hero__plate{display:none}
+.cards{grid-template-columns:1fr}
+.card--featured{grid-column:span 1}
+.timeline::before{left:40px}
+.timeline__item{grid-template-columns:60px 1fr;gap:1.2rem}
+.timeline__item::before{left:36px}
+.timeline__year{font-size:1.4rem;text-align:left}
+.badge-row{grid-template-columns:100px 1fr;gap:1.2rem}
+.badge{width:100px;height:100px}
+.badge-row p{font-size:1.05rem}
+.footer__cols{grid-template-columns:1fr 1fr}
+.footer__bar{flex-direction:column;gap:0.6rem;text-align:center}
+.ecole__stats{grid-template-columns:1fr;gap:1.5rem}
+.stat{flex-direction:row;align-items:center;gap:1.2rem}
+.stat__figure{font-size:2.4rem}
+.planning__cta{grid-template-columns:1fr;gap:1.5rem}
+.planning__cta-text p:not(.eyebrow){font-size:1.1rem}
+.planning__cta .btn{width:100%;justify-content:center}
+.inscription-list{grid-template-columns:1fr;gap:1.6rem}
+.compet-list li{grid-template-columns:1fr auto;column-gap:0.6rem}
+.compet-list .indice{grid-column:1}
+.compet-list .amount{grid-column:2;text-align:right;font-size:1.4rem}
+.compet-list .unit{grid-column:2;text-align:right}
+.tarifs__line-list li{flex-direction:column;gap:0.4rem;align-items:flex-start}
+.tarif-card__price .amount{font-size:3.2rem}
+}
+@media(max-width:480px){
+.nav__sub{display:none}
+.nav__name{font-size:1.05rem}
+.monogram{width:36px;height:36px}
+.hero__ctas{flex-direction:column;align-items:stretch}
+.hero__ctas .btn{justify-content:center}
+}
+@media(prefers-reduced-motion:reduce){
+*,*::before,*::after{animation-duration:0.01ms!important;animation-iteration-count:1!important;transition-duration:0.01ms!important;scroll-behavior:auto!important}
+[data-reveal]{opacity:1;transform:none}
+}
+  </style>
+</head>
+<body>
+
+  <div class="demo-watermark" aria-hidden="true"></div>
+  <aside class="demo-badge" role="note" aria-label="Site de démonstration">
+    <span class="demo-badge__tag">Démo</span>
+    <span class="demo-badge__text">© Valentin Mallié-Morfaux · 07 67 63 53 30 · Reproduction interdite</span>
+  </aside>
+
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"><div class="cursor__ring"></div><div class="cursor__dot"></div></div>
+  <div class="progress" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__brand" aria-label="L'Écrin d'Assas — accueil">
+        <svg class="monogram" viewBox="0 0 60 60" aria-hidden="true">
+          <path d="M15 15 Q15 42 30 50 Q45 42 45 15" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+          <circle cx="18" cy="18" r="1.2" fill="currentColor"/>
+          <circle cx="42" cy="18" r="1.2" fill="currentColor"/>
+          <circle cx="16" cy="28" r="0.9" fill="currentColor"/>
+          <circle cx="44" cy="28" r="0.9" fill="currentColor"/>
+          <text x="30" y="35" font-family="Cormorant Garamond,serif" font-style="italic" font-size="14" fill="currentColor" text-anchor="middle">ÉA</text>
+        </svg>
+        <span class="nav__wordmark">
+          <span class="nav__name">L'Écrin d'Assas</span>
+          <span class="nav__sub">Centre équestre · Assas</span>
+        </span>
+      </a>
+      <nav class="nav__links" aria-label="Navigation principale">
+        <a href="#ecole">L'École</a>
+        <a href="#activites">Activités</a>
+        <a href="#planning">Planning</a>
+        <a href="#tarifs">Tarifs</a>
+        <a href="#palmares">Palmarès</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="tel:+33616384250" class="nav__cta"><span class="nav__cta-line">06 16 38 42 50</span></a>
+      <button class="nav__burger" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+    <div class="drawer" aria-hidden="true">
+      <a href="#ecole">I. L'École</a>
+      <a href="#activites">II. Activités</a>
+      <a href="#planning">III. Planning</a>
+      <a href="#tarifs">IV. Tarifs</a>
+      <a href="#palmares">V. Palmarès</a>
+      <a href="#temoignages">VI. Témoignages</a>
+      <a href="#contact">VII. Contact</a>
+      <a href="tel:+33616384250" class="drawer__phone">06 16 38 42 50</a>
+    </div>
+  </header>
+
+  <section class="hero" id="hero">
+    <div class="hero__media">
+      <img src="https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?w=2400&q=85&auto=format&fit=crop" alt="Cheval au galop dans une lumière dorée de fin de journée" class="hero__img" />
+      <div class="hero__veil"></div>
+    </div>
+    <div class="hero__content">
+      <p class="hero__eyebrow" data-reveal><span class="hairline"></span>Équitation de légèreté · Assas · Depuis 2010</p>
+      <h1 class="hero__title" data-reveal data-reveal-delay="120">L'Écrin <em>d'Assas</em></h1>
+      <p class="hero__lead" data-reveal data-reveal-delay="240">Une maison dédiée à l'enseignement juste du cheval,<br />au cœur des collines du Languedoc.</p>
+      <div class="hero__ctas" data-reveal data-reveal-delay="360">
+        <a href="#ecole" class="btn btn--filled"><span>Découvrir l'école</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14M11 4l6 6-6 6" stroke="currentColor" fill="none" stroke-width="1.2"/></svg></a>
+        <a href="#contact" class="btn btn--ghost"><span>Nous contacter</span></a>
+      </div>
+    </div>
+    <div class="hero__scroll" aria-hidden="true"><span class="hero__scroll-line"></span><span class="hero__scroll-text">Descendre</span></div>
+    <div class="hero__plate" aria-hidden="true">
+      <svg viewBox="0 0 280 80">
+        <text x="140" y="28" font-family="Italiana,serif" font-size="10" fill="currentColor" text-anchor="middle" letter-spacing="3">CHEMIN DÉPARTEMENTAL 145</text>
+        <line x1="100" y1="42" x2="180" y2="42" stroke="currentColor" stroke-width="0.4"/>
+        <text x="140" y="62" font-family="Cormorant Garamond,serif" font-style="italic" font-size="18" fill="currentColor" text-anchor="middle">Assas — 34820</text>
+      </svg>
+    </div>
+  </section>
+
+  <section class="section ecole" id="ecole">
+    <span class="numeral" aria-hidden="true">I</span>
+    <div class="section__head">
+      <p class="eyebrow" data-reveal><span class="hairline"></span>I. La maison</p>
+      <h2 class="section__title" data-reveal data-reveal-delay="100">Une équitation <em>juste</em>,<br />transmise avec exigence.</h2>
+    </div>
+    <div class="ecole__grid">
+      <div class="ecole__portrait" data-reveal>
+        <img src="https://images.unsplash.com/photo-1551870924-cc69fa4d7afe?w=900&q=85&auto=format&fit=crop" alt="Serge Bodren auprès d'un cheval, lumière naturelle" loading="lazy" />
+        <div class="ecole__caption">
+          <span class="ecole__caption-name">Serge Bodren</span>
+          <span class="ecole__caption-role">Fondateur · Enseignant</span>
+        </div>
+      </div>
+      <div class="ecole__body">
+        <p class="ecole__lead" data-reveal>Depuis quinze ans, Serge Bodren enseigne une équitation fondée sur l'écoute, la finesse de la main et la disponibilité du cheval.</p>
+        <p data-reveal data-reveal-delay="80">À <em>L'Écrin d'Assas</em>, chaque cours réunit six cavaliers au maximum. On y apprend la légèreté plutôt que la force, l'observation plutôt que la contrainte. Les enfants y débutent dès huit ans, les compétiteurs s'y préparent, les propriétaires y trouvent une pension exigeante.</p>
+        <p data-reveal data-reveal-delay="140">La maison est labellisée <em>Sport-Étude</em> et accueille également les apprentis du CFA équin de la région.</p>
+        <div class="ecole__stats" data-reveal data-reveal-delay="200">
+          <div class="stat"><span class="stat__figure">VI</span><span class="stat__label">Élèves maximum<br />par reprise</span></div>
+          <div class="stat"><span class="stat__figure">XV</span><span class="stat__label">Années<br />d'enseignement</span></div>
+          <div class="stat"><span class="stat__figure">II</span><span class="stat__label">Labels d'État<br />Sport-Étude · CFA</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section activites" id="activites">
+    <span class="numeral" aria-hidden="true">II</span>
+    <div class="section__head">
+      <p class="eyebrow" data-reveal><span class="hairline"></span>II. Nos activités</p>
+      <h2 class="section__title" data-reveal data-reveal-delay="100">Cinq <em>disciplines</em>,<br />une seule exigence.</h2>
+    </div>
+    <div class="cards">
+      <article class="card" data-reveal>
+        <div class="card__num">01</div>
+        <h3 class="card__title">École d'équitation</h3>
+        <p class="card__meta">Dès 8 ans · Galop 1 à 7</p>
+        <p class="card__body">Reprises hebdomadaires en petits groupes, progression douce et structurée, passages de galops.</p>
+        <a href="#contact" class="card__link">En savoir plus<svg viewBox="0 0 20 20"><path d="M3 10h14M11 4l6 6-6 6" stroke="currentColor" fill="none" stroke-width="1.2"/></svg></a>
+      </article>
+      <article class="card" data-reveal data-reveal-delay="80">
+        <div class="card__num">02</div>
+        <h3 class="card__title">Stages intensifs</h3>
+        <p class="card__meta">Vacances scolaires · 5 jours</p>
+        <p class="card__body">Immersion complète : équitation, soins, théorie. Pour progresser en une semaine ce que l'année ne permet pas toujours.</p>
+        <a href="#contact" class="card__link">En savoir plus<svg viewBox="0 0 20 20"><path d="M3 10h14M11 4l6 6-6 6" stroke="currentColor" fill="none" stroke-width="1.2"/></svg></a>
+      </article>
+      <article class="card card--featured" data-reveal data-reveal-delay="160">
+        <div class="card__num">03</div>
+        <h3 class="card__title">Pension &amp; écurie de propriétaires</h3>
+        <p class="card__meta">Boxes &amp; paddocks · Soins quotidiens</p>
+        <p class="card__body">Travail à la longe, sorties au paddock, suivi vétérinaire et maréchal. Une pension où le cheval reste cheval.</p>
+        <a href="#contact" class="card__link">En savoir plus<svg viewBox="0 0 20 20"><path d="M3 10h14M11 4l6 6-6 6" stroke="currentColor" fill="none" stroke-width="1.2"/></svg></a>
+      </article>
+      <article class="card" data-reveal data-reveal-delay="240">
+        <div class="card__num">04</div>
+        <h3 class="card__title">Section compétition</h3>
+        <p class="card__meta">CSO · CCE · Dressage amateur</p>
+        <p class="card__body">Préparation technique et mentale, déplacements sur les concours régionaux et nationaux. Quinze podiums en 2024.</p>
+        <a href="#palmares" class="card__link">Voir le palmarès<svg viewBox="0 0 20 20"><path d="M3 10h14M11 4l6 6-6 6" stroke="currentColor" fill="none" stroke-width="1.2"/></svg></a>
+      </article>
+      <article class="card" data-reveal data-reveal-delay="320">
+        <div class="card__num">05</div>
+        <h3 class="card__title">Formation CFA équin</h3>
+        <p class="card__meta">Apprentissage · BPJEPS</p>
+        <p class="card__body">Accueil des apprentis du CFA, encadrement professionnel et préparation aux métiers du cheval.</p>
+        <a href="#contact" class="card__link">En savoir plus<svg viewBox="0 0 20 20"><path d="M3 10h14M11 4l6 6-6 6" stroke="currentColor" fill="none" stroke-width="1.2"/></svg></a>
+      </article>
+    </div>
+  </section>
+
+  <section class="section planning" id="planning">
+    <span class="numeral" aria-hidden="true">III</span>
+    <div class="section__head">
+      <p class="eyebrow" data-reveal><span class="hairline"></span>III. Planning de la saison</p>
+      <h2 class="section__title" data-reveal data-reveal-delay="100">Rentrée fixée au<br /><em>mardi 1<sup>er</sup> septembre 2026.</em></h2>
+    </div>
+    <div class="planning__wrap">
+      <div class="planning__grid" data-reveal>
+        <div class="planning__head">Horaire</div>
+        <div class="planning__head">Lundi</div>
+        <div class="planning__head">Mardi</div>
+        <div class="planning__head">Mercredi</div>
+        <div class="planning__head">Jeudi</div>
+        <div class="planning__head">Vendredi</div>
+        <div class="planning__head">Samedi</div>
+        <div class="planning__time">09h00 – 10h30</div>
+        <div class="planning__slot planning__slot--empty">—</div>
+        <div class="planning__slot planning__slot--empty">—</div>
+        <div class="planning__slot"><span class="slot-name">Galop 1</span><span class="slot-tag">Enfants</span></div>
+        <div class="planning__slot planning__slot--empty">—</div>
+        <div class="planning__slot planning__slot--empty">—</div>
+        <div class="planning__slot planning__slot--special"><span class="slot-name">Stage technique</span><span class="slot-tag">Tous niveaux</span></div>
+        <div class="planning__time">10h45 – 12h15</div>
+        <div class="planning__slot"><span class="slot-name">Galop 3</span></div>
+        <div class="planning__slot"><span class="slot-name">Galop 2</span></div>
+        <div class="planning__slot"><span class="slot-name">Galop 3</span></div>
+        <div class="planning__slot planning__slot--empty">—</div>
+        <div class="planning__slot planning__slot--empty">—</div>
+        <div class="planning__slot"><span class="slot-name">Galop 4</span></div>
+        <div class="planning__time">14h00 – 15h30</div>
+        <div class="planning__slot planning__slot--empty">—</div>
+        <div class="planning__slot planning__slot--empty">—</div>
+        <div class="planning__slot"><span class="slot-name">Poneys</span><span class="slot-tag">Dès 8 ans</span></div>
+        <div class="planning__slot planning__slot--empty">—</div>
+        <div class="planning__slot"><span class="slot-name">Galop 1</span></div>
+        <div class="planning__slot"><span class="slot-name">Galop 5</span></div>
+        <div class="planning__time">16h00 – 17h30</div>
+        <div class="planning__slot"><span class="slot-name">Galop 2</span></div>
+        <div class="planning__slot"><span class="slot-name">Galop 4</span></div>
+        <div class="planning__slot"><span class="slot-name">Galop 5</span></div>
+        <div class="planning__slot"><span class="slot-name">Galop 2</span></div>
+        <div class="planning__slot"><span class="slot-name">Galop 3</span></div>
+        <div class="planning__slot planning__slot--special"><span class="slot-name">Compétition</span><span class="slot-tag">Section sport</span></div>
+        <div class="planning__time">18h00 – 19h30</div>
+        <div class="planning__slot"><span class="slot-name">Adultes</span></div>
+        <div class="planning__slot"><span class="slot-name">Adultes</span></div>
+        <div class="planning__slot planning__slot--empty">—</div>
+        <div class="planning__slot"><span class="slot-name">Adultes</span></div>
+        <div class="planning__slot"><span class="slot-name">Adultes</span></div>
+        <div class="planning__slot planning__slot--empty">—</div>
+      </div>
+      <p class="planning__note" data-reveal><em>Note ·</em> Les reprises du dimanche matin sont réservées aux propriétaires en pension. Sur demande.</p>
+    </div>
+    <div class="planning__cta" data-reveal>
+      <div class="planning__cta-text">
+        <p class="eyebrow"><span class="hairline"></span>Réserver une place</p>
+        <p>Les reprises se complètent rapidement. Pour une visite ou une inscription, prenez contact directement avec Serge.</p>
+      </div>
+      <a href="#contact" class="btn btn--filled"><span>Nous contacter</span><svg viewBox="0 0 20 20"><path d="M3 10h14M11 4l6 6-6 6" stroke="currentColor" fill="none" stroke-width="1.2"/></svg></a>
+    </div>
+  </section>
+
+  <section class="section tarifs" id="tarifs">
+    <span class="numeral" aria-hidden="true">IV</span>
+    <div class="section__head">
+      <p class="eyebrow" data-reveal><span class="hairline"></span>IV. Tarifs &amp; forfaits</p>
+      <h2 class="section__title" data-reveal data-reveal-delay="100">Une saison,<br />deux <em>parcours.</em></h2>
+      <p class="section__lead" data-reveal data-reveal-delay="180">La saison suit le rythme scolaire — de septembre à juin, hors vacances. L'enseignement s'organise autour de deux voies distinctes : l'école loisir et la section compétition.</p>
+    </div>
+    <div class="tarifs__inscription" data-reveal>
+      <p class="tarifs__sub-eyebrow">Frais d'inscription annuels</p>
+      <ul class="inscription-list">
+        <li><span class="ins-label">Cotisation</span><span class="ins-value">120 €</span><span class="ins-hint">par an · TVA 20 % incluse</span></li>
+        <li><span class="ins-label">Licence FFE</span><span class="ins-value">29 — 40 €</span><span class="ins-hint">enfant · adulte (hors TVA)</span></li>
+        <li><span class="ins-label">Licence compétition Poney/Club</span><span class="ins-value">Offerte</span><span class="ins-hint">incluse au pack compétition</span></li>
+      </ul>
+    </div>
+    <div class="tarifs__block">
+      <div class="tarifs__block-head" data-reveal>
+        <p class="tarifs__sub-eyebrow">Première voie</p>
+        <h3>L'école — loisirs &amp; techniques</h3>
+        <p>Sans compétition · forfait 10 mois · 30 semaines de cours et 8 demi-journées de stage. Tarifs TTC, TVA 5,5 % incluse.</p>
+      </div>
+      <div class="tarifs__cards">
+        <article class="tarif-card" data-reveal>
+          <p class="tarif-card__niveau">Débutant</p>
+          <p class="tarif-card__price"><span class="amount">100</span><span class="unit">€ / mois</span></p>
+          <p class="tarif-card__year">— soit 1 000 € à l'année</p>
+          <p class="tarif-card__detail">1 cours / semaine</p>
+        </article>
+        <article class="tarif-card" data-reveal data-reveal-delay="80">
+          <p class="tarif-card__niveau">Galop 1 &amp; 2</p>
+          <p class="tarif-card__price"><span class="amount">120</span><span class="unit">€ / mois</span></p>
+          <p class="tarif-card__year">— soit 1 200 € à l'année</p>
+          <p class="tarif-card__detail">1 cours / semaine</p>
+        </article>
+        <article class="tarif-card" data-reveal data-reveal-delay="160">
+          <p class="tarif-card__niveau">Galop 3 et plus</p>
+          <p class="tarif-card__price"><span class="amount">140</span><span class="unit">€ / mois</span></p>
+          <p class="tarif-card__year">— soit 1 400 € à l'année</p>
+          <p class="tarif-card__detail">1 cours / semaine</p>
+        </article>
+      </div>
+      <p class="tarifs__perk" data-reveal><em>Inclus —</em> Une demi-journée de stage offerte par semaine de vacances scolaires (valeur 40 €).</p>
+    </div>
+    <div class="tarifs__block tarifs__block--dark" data-reveal>
+      <div class="tarifs__block-head">
+        <p class="tarifs__sub-eyebrow">Deuxième voie</p>
+        <h3>Pack compétition</h3>
+        <p>L'accès aux cours de compétition nécessite la souscription d'au moins un forfait concours.</p>
+      </div>
+      <div class="tarifs__compet-grid">
+        <div class="compet-col">
+          <p class="compet-col__title">Une séance hebdomadaire</p>
+          <p class="compet-col__sub">+ 8 demi-journées de stage</p>
+          <ul class="compet-list">
+            <li><span class="indice">Indice 4</span><span class="amount">140 €</span><span class="unit">/ mois</span></li>
+            <li><span class="indice">Indice 3</span><span class="amount">160 €</span><span class="unit">/ mois</span></li>
+          </ul>
+        </div>
+        <div class="compet-col compet-col--featured">
+          <p class="compet-col__title">Deux séances hebdomadaires</p>
+          <p class="compet-col__sub">+ 16 demi-journées de stage · accès libre aux soins toute la semaine</p>
+          <ul class="compet-list">
+            <li><span class="indice">Indice 4</span><span class="amount">240 €</span><span class="unit">/ mois</span><span class="horses"><em>Riou · Réal · Limbo · Fulbert · Horméo</em></span></li>
+            <li><span class="indice">Indice 3</span><span class="amount">280 €</span><span class="unit">/ mois</span><span class="horses"><em>Lady · Réal · Horméo · L'Urus</em></span></li>
+            <li><span class="indice">Indice 2</span><span class="amount">320 €</span><span class="unit">/ mois</span><span class="horses"><em>Indiana · L'Urus · Imprévu · Jump · Bloody · Groove</em></span></li>
+            <li><span class="indice">Indice 1</span><span class="amount">360 €</span><span class="unit">/ mois</span><span class="horses"><em>Indiana · Jump · Groove · Bloody · Imprévu · L'Urus</em></span></li>
+            <li><span class="indice">Indice élite</span><span class="amount">Sur mesure</span><span class="unit">à discuter</span><span class="horses"><em>Indiana · Jump · Groove · Bloody · Imprévu</em></span></li>
+          </ul>
+        </div>
+      </div>
+      <p class="tarifs__perk"><em>À savoir —</em> Tarifs sans exclusivité. Exclusivité possible uniquement sous forme de location avec pension et cours. Nouveaux poneys et chevaux disponibles avant septembre.</p>
+    </div>
+    <div class="tarifs__split">
+      <div class="tarifs__block" data-reveal>
+        <div class="tarifs__block-head">
+          <p class="tarifs__sub-eyebrow">Forfaits concours</p>
+          <h3>Sur le terrain</h3>
+        </div>
+        <ul class="tarifs__line-list">
+          <li><span>Forfait 10 passages</span><b>600 €</b></li>
+          <li><span>Forfait 20 passages</span><b>1 000 €</b></li>
+          <li class="line-divider" aria-hidden="true"></li>
+          <li><span>Concours extérieurs</span><b>70 €</b></li>
+          <li><span>Passage supplémentaire</span><b>40 €</b></li>
+          <li><span>Concours à l'Écrin</span><b>35 €</b></li>
+          <li><span>Championnat régional · Rodez <em>(5 jours)</em></span><b>450 — 650 €</b></li>
+          <li><span>Championnat de France · Lamotte <em>(8 jours)</em></span><b>1 000 — 1 800 €</b></li>
+        </ul>
+      </div>
+      <div class="tarifs__block" data-reveal data-reveal-delay="120">
+        <div class="tarifs__block-head">
+          <p class="tarifs__sub-eyebrow">Cours particuliers</p>
+          <h3>En tête-à-tête</h3>
+        </div>
+        <ul class="tarifs__line-list">
+          <li><span>Cours individuel</span><b>650 €</b></li>
+          <li><span>Cours en binôme</span><b>950 €</b></li>
+        </ul>
+        <p class="tarifs__perk-mini"><em>—</em> Forfait de 10 cours · soit 65 € à 95 € la séance</p>
+      </div>
+    </div>
+    <p class="tarifs__footnote" data-reveal><em>Modalités de règlement —</em> Mensualisation possible, exclusivement par virement bancaire. Cotisation soumise à TVA 20 %, cours à TVA 5,5 %, licences FFE hors TVA. Tarifs en vigueur pour la saison 2025/2026.</p>
+  </section>
+
+  <section class="section palmares" id="palmares">
+    <span class="numeral" aria-hidden="true">V</span>
+    <div class="section__head">
+      <p class="eyebrow" data-reveal><span class="hairline"></span>V. Compétitions &amp; palmarès</p>
+      <h2 class="section__title" data-reveal data-reveal-delay="100">Quinze saisons,<br />une <em>maison de podiums.</em></h2>
+    </div>
+    <div class="badge-row" data-reveal>
+      <div class="badge">
+        <svg viewBox="0 0 60 60" aria-hidden="true">
+          <circle cx="30" cy="30" r="26" fill="none" stroke="currentColor" stroke-width="0.8"/>
+          <circle cx="30" cy="30" r="20" fill="none" stroke="currentColor" stroke-width="0.4"/>
+          <text x="30" y="28" font-family="Italiana,serif" font-size="9" fill="currentColor" text-anchor="middle" letter-spacing="2">CHAMPION</text>
+          <text x="30" y="38" font-family="Cormorant Garamond,serif" font-style="italic" font-size="9" fill="currentColor" text-anchor="middle">du GCT 2024</text>
+        </svg>
+      </div>
+      <p>Reconnaissance officielle du Global Champions Tour pour la qualité d'enseignement et la régularité des résultats de la section sport.</p>
+    </div>
+    <ol class="timeline">
+      <li class="timeline__item" data-reveal>
+        <span class="timeline__year">2024</span>
+        <div class="timeline__body">
+          <h4>Champion régional CSO Amateur</h4>
+          <p>Léa Durand remporte la finale Languedoc-Roussillon sur Eclipse, avec un parcours sans-faute en 56 secondes.</p>
+        </div>
+      </li>
+      <li class="timeline__item" data-reveal data-reveal-delay="80">
+        <span class="timeline__year">2023</span>
+        <div class="timeline__body">
+          <h4>Vice-Champion de France Amateur 1</h4>
+          <p>Thomas Reynaud, formé à l'Écrin depuis ses 12 ans, monte sur la deuxième marche du podium à Lamotte-Beuvron.</p>
+        </div>
+      </li>
+      <li class="timeline__item" data-reveal data-reveal-delay="160">
+        <span class="timeline__year">2022</span>
+        <div class="timeline__body">
+          <h4>Première place CCE Pro 3</h4>
+          <p>Marie Vidal et Vaillant s'imposent sur l'épreuve nationale du Pin-au-Haras.</p>
+        </div>
+      </li>
+      <li class="timeline__item" data-reveal data-reveal-delay="240">
+        <span class="timeline__year">2021</span>
+        <div class="timeline__body">
+          <h4>Top 5 Critérium régional</h4>
+          <p>Cinq cavaliers de la section dans les huit premiers du critérium dressage Occitanie.</p>
+        </div>
+      </li>
+      <li class="timeline__item" data-reveal data-reveal-delay="320">
+        <span class="timeline__year">2010</span>
+        <div class="timeline__body">
+          <h4>Fondation de L'Écrin d'Assas</h4>
+          <p>Serge Bodren ouvre la structure avec quatre boxes, deux paddocks et la conviction qu'on peut faire autrement.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="section temoignages" id="temoignages">
+    <span class="numeral" aria-hidden="true">VI</span>
+    <div class="section__head">
+      <p class="eyebrow" data-reveal><span class="hairline"></span>VI. Paroles de la maison</p>
+      <h2 class="section__title" data-reveal data-reveal-delay="100">Ce qu'ils en <em>disent.</em></h2>
+    </div>
+    <div class="quotes">
+      <blockquote class="quote" data-reveal>
+        <svg class="quote__mark" viewBox="0 0 40 40" aria-hidden="true"><text x="20" y="34" font-family="Cormorant Garamond,serif" font-style="italic" font-size="48" fill="currentColor" text-anchor="middle">«</text></svg>
+        <p>Léa a passé son Galop 4 sans pression, avec une rigueur que je n'ai trouvée nulle part ailleurs. Serge prend le temps. C'est devenu rare.</p>
+        <footer><span class="quote__name">Camille L.</span><span class="quote__role">Maman de Léa · Galop 4</span></footer>
+      </blockquote>
+      <blockquote class="quote" data-reveal data-reveal-delay="120">
+        <svg class="quote__mark" viewBox="0 0 40 40" aria-hidden="true"><text x="20" y="34" font-family="Cormorant Garamond,serif" font-style="italic" font-size="48" fill="currentColor" text-anchor="middle">«</text></svg>
+        <p>J'ai monté dans cinq écuries avant L'Écrin. C'est la première où l'on m'a parlé du cheval, vraiment, avant de me parler de mes mains.</p>
+        <footer><span class="quote__name">Thomas R.</span><span class="quote__role">Section compétition · Amateur 1</span></footer>
+      </blockquote>
+      <blockquote class="quote" data-reveal data-reveal-delay="240">
+        <svg class="quote__mark" viewBox="0 0 40 40" aria-hidden="true"><text x="20" y="34" font-family="Cormorant Garamond,serif" font-style="italic" font-size="48" fill="currentColor" text-anchor="middle">«</text></svg>
+        <p>Ma jument est en pension depuis trois ans. Sortie chaque jour, suivie au gramme près, comme à la maison. C'est un soulagement quotidien.</p>
+        <footer><span class="quote__name">Sophie M.</span><span class="quote__role">Propriétaire · Pension complète</span></footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <section class="section contact" id="contact">
+    <span class="numeral" aria-hidden="true">VII</span>
+    <div class="section__head">
+      <p class="eyebrow" data-reveal><span class="hairline"></span>VII. Nous trouver</p>
+      <h2 class="section__title" data-reveal data-reveal-delay="100">Venez nous <em>rencontrer.</em></h2>
+    </div>
+    <div class="contact__grid">
+      <div class="contact__info" data-reveal>
+        <div class="contact__block">
+          <p class="contact__label">L'adresse</p>
+          <p class="contact__value">L'Écrin d'Assas<br />Chemin Départemental 145<br />34820 Assas — Hérault</p>
+        </div>
+        <div class="contact__block">
+          <p class="contact__label">Le téléphone</p>
+          <a class="contact__value contact__link" href="tel:+33616384250">06 16 38 42 50</a>
+        </div>
+        <div class="contact__block">
+          <p class="contact__label">Le courriel</p>
+          <a class="contact__value contact__link" href="mailto:contact@ecrin-assas.fr">contact@ecrin-assas.fr</a>
+        </div>
+        <div class="contact__block">
+          <p class="contact__label">Horaires</p>
+          <p class="contact__value">Lundi au samedi<br />09h00 — 19h30<br /><em>Sur rendez-vous le dimanche</em></p>
+        </div>
+        <div class="contact__social">
+          <a href="#" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" width="18" height="18"><path d="M14 8h2V5h-2a3 3 0 0 0-3 3v2H9v3h2v6h3v-6h2.4l.6-3H14V8.5c0-.3.2-.5.5-.5z" fill="currentColor"/></svg>
+            Facebook
+          </a>
+          <a href="#" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="18" height="18"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"/></svg>
+            Instagram <em>(bientôt)</em>
+          </a>
+        </div>
+        <a href="tel:+33616384250" class="btn btn--filled btn--block contact__call">
+          <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M3 5l3-1 2 3-2 1c.5 2 2 3.5 4 4l1-2 3 2-1 3a2 2 0 0 1-2 1 13 13 0 0 1-9-9 2 2 0 0 1 1-2z" fill="currentColor"/></svg>
+          <span>Appeler Serge maintenant</span>
+        </a>
+      </div>
+      <div class="contact__map" data-reveal data-reveal-delay="120">
+        <iframe title="Carte — L'Écrin d'Assas, 34820 Assas" src="https://www.openstreetmap.org/export/embed.html?bbox=3.890%2C43.690%2C3.940%2C43.730&amp;layer=mapnik&amp;marker=43.7117%2C3.9133" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <div class="contact__pin">
+          <svg viewBox="0 0 60 60" aria-hidden="true"><path d="M30 4 Q44 4 44 22 Q44 38 30 54 Q16 38 16 22 Q16 4 30 4Z" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="30" cy="22" r="5" fill="currentColor"/></svg>
+          <span>Assas — 34820</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <svg class="monogram monogram--large" viewBox="0 0 60 60" aria-hidden="true">
+          <path d="M15 15 Q15 42 30 50 Q45 42 45 15" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+          <circle cx="18" cy="18" r="1.2" fill="currentColor"/>
+          <circle cx="42" cy="18" r="1.2" fill="currentColor"/>
+          <text x="30" y="35" font-family="Cormorant Garamond,serif" font-style="italic" font-size="14" fill="currentColor" text-anchor="middle">ÉA</text>
+        </svg>
+        <p class="footer__name">L'Écrin d'Assas</p>
+        <p class="footer__tag"><em>Équitation de légèreté · Depuis 2010</em></p>
+      </div>
+      <div class="footer__cols">
+        <div class="footer__col">
+          <p class="footer__col-title">La maison</p>
+          <a href="#ecole">L'école</a>
+          <a href="#activites">Activités</a>
+          <a href="#planning">Planning</a>
+          <a href="#tarifs">Tarifs</a>
+        </div>
+        <div class="footer__col">
+          <p class="footer__col-title">La structure</p>
+          <a href="#palmares">Palmarès</a>
+          <a href="#temoignages">Témoignages</a>
+          <a href="#contact">Nous trouver</a>
+        </div>
+        <div class="footer__col">
+          <p class="footer__col-title">Pratique</p>
+          <a href="tel:+33616384250">06 16 38 42 50</a>
+          <a href="mailto:contact@ecrin-assas.fr">contact@ecrin-assas.fr</a>
+          <a href="#contact">Chemin Départemental 145<br />34820 Assas</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bar">
+      <p>© <span id="year">2026</span> — L'Écrin d'Assas. Tous droits réservés.</p>
+      <p><em>Site conçu avec attention.</em></p>
+    </div>
+  </footer>
+
+  <script>
+(()=>{'use strict';
+document.documentElement.classList.add('js-ready');
+const yearEl=document.getElementById('year');if(yearEl)yearEl.textContent=new Date().getFullYear();
+const cursor=document.querySelector('.cursor'),cursorRing=document.querySelector('.cursor__ring'),cursorDot=document.querySelector('.cursor__dot');
+let mx=innerWidth/2,my=innerHeight/2,rx=mx,ry=my;
+if(cursor&&matchMedia('(hover: hover)').matches){
+  addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;cursorDot.style.transform=`translate3d(${mx}px,${my}px,0)`});
+  const renderRing=()=>{rx+=(mx-rx)*0.18;ry+=(my-ry)*0.18;cursorRing.style.transform=`translate3d(${rx}px,${ry}px,0)`;requestAnimationFrame(renderRing)};renderRing();
+  document.querySelectorAll('a,button,.card,.quote,.tarif-card,input,textarea,select').forEach(el=>{el.addEventListener('mouseenter',()=>cursor.classList.add('is-hover'));el.addEventListener('mouseleave',()=>cursor.classList.remove('is-hover'))});
+  document.addEventListener('mouseleave',()=>cursor.style.opacity='0');document.addEventListener('mouseenter',()=>cursor.style.opacity='1');
+}
+const nav=document.getElementById('nav');
+const onScroll=()=>{
+  if(scrollY>80)nav.classList.add('is-stuck');else nav.classList.remove('is-stuck');
+  const docH=document.documentElement.scrollHeight-innerHeight;
+  document.querySelector('.progress').style.width=Math.min(100,(scrollY/docH)*100)+'%';
+  const hero=document.querySelector('.hero__img');
+  if(hero&&scrollY<innerHeight){const o=scrollY*0.25;hero.style.transform=`translateY(${o}px) scale(${1+scrollY*0.0003})`}
+};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const revealEls=document.querySelectorAll('[data-reveal]');
+const reveal=el=>{if(el.classList.contains('is-visible'))return;const d=parseInt(el.dataset.revealDelay||0,10);if(d>0)setTimeout(()=>el.classList.add('is-visible'),d);else el.classList.add('is-visible')};
+if('IntersectionObserver' in window){
+  const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){reveal(e.target);o.unobserve(e.target)}}),{threshold:0,rootMargin:'0px 0px 25% 0px'});
+  revealEls.forEach(el=>o.observe(el));
+  requestAnimationFrame(()=>{const f=innerHeight*1.25;revealEls.forEach(el=>{if(el.getBoundingClientRect().top<f)reveal(el)})});
+  let t;addEventListener('scroll',()=>{clearTimeout(t);t=setTimeout(()=>{const f=innerHeight*1.25;document.querySelectorAll('[data-reveal]:not(.is-visible)').forEach(el=>{if(el.getBoundingClientRect().top<f)reveal(el)})},150)},{passive:true});
+}else{revealEls.forEach(reveal)}
+const burger=document.querySelector('.nav__burger'),drawer=document.querySelector('.drawer');
+if(burger&&drawer){
+  burger.addEventListener('click',()=>{const open=drawer.classList.toggle('is-open');burger.setAttribute('aria-expanded',String(open));drawer.setAttribute('aria-hidden',String(!open));document.body.style.overflow=open?'hidden':''});
+  drawer.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{drawer.classList.remove('is-open');burger.setAttribute('aria-expanded','false');drawer.setAttribute('aria-hidden','true');document.body.style.overflow=''}));
+}
+document.querySelectorAll('a[href^="#"]').forEach(link=>{
+  link.addEventListener('click',e=>{const h=link.getAttribute('href');if(h.length<2)return;const t=document.querySelector(h);if(!t)return;e.preventDefault();scrollTo({top:t.getBoundingClientRect().top+scrollY-nav.offsetHeight+1,behavior:'smooth'})});
+});
+})();
+  </script>
+</body>
+</html>
